@@ -1,4 +1,4 @@
-Welcome to the pentaho wiki!
+pentahoに関するメモ
 
 # data integration
 ## Table input
