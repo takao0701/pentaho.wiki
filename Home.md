@@ -6,3 +6,4 @@ jdbcドライバ等を使用して、SQLを実行する。次のステップでt
 
 ## Text file output
 csvファイル等の出力ステップ。Fieldsタブの「Minimal width」をクリックして、必ず空白をtrimするように設定する。
+
